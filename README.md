@@ -170,8 +170,9 @@ Users can select a piece of documentation and submit it as feedback using `Ctrl 
 
 This makes it possible to build a documentation system where users can report incorrect, unclear, or outdated information directly from the interface.
 
-### Project Structure
-```
+## Project Structure
+
+```text
 template-base/
 ├── 📁 api/                       # Serverless API endpoints
 │   └── 📄 feedback.js            # Feedback API endpoint
@@ -189,7 +190,7 @@ template-base/
 └── 📄 vite.config.js             # Vite configuration
 ```
 
-### Customization
+## Customization
 
 The template is intentionally structured so that the application interface and documentation content can be modified independently.
 
@@ -209,7 +210,7 @@ You can customize:
 
 The main documentation content can be replaced directly in `index.html`, while the application interface is organized inside `src/`.
 
-### Deployment
+## Deployment
 
 The project can be deployed to any platform that supports static Vite applications.
 
@@ -242,6 +243,6 @@ Template Base can be used as a foundation for:
 - Interactive Markdown documentation
 - Structured information portals
 
-### License
+## License
 
 This project is provided as a reusable template. You can adapt the source code and documentation structure to fit your own project requirements.
